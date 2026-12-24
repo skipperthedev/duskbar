@@ -1,0 +1,18 @@
+# Builds everything from the source that is on this page and runs the tests that need no screen.
+name: Check
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: dotnet build src/Duskbar -c Release
+      - run: dotnet build src/Cleaner -c Release
+      - run: dotnet test tests/Cleaner.Tests -c Release
+      - run: dotnet test tests/Duskbar.Tests -c Release --filter "FullyQualifiedName~UpdateTests"

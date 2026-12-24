@@ -1,0 +1,1506 @@
+[
+ {
+  "id": "WPFTweaksTelemetry",
+  "group": "recommended",
+  "name": "Stop Windows tracking",
+  "note": "Turns off usage reports, ad ID, typing and speech data, and the services that send them.",
+  "reg": [
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo",
+    "name": "Enabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Privacy",
+    "name": "TailoredExperiencesWithDiagnosticDataEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Speech_OneCore\\Settings\\OnlineSpeechPrivacy",
+    "name": "HasAccepted",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Input\\TIPC",
+    "name": "Enabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\InputPersonalization",
+    "name": "RestrictImplicitInkCollection",
+    "type": "DWord",
+    "value": "1",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\InputPersonalization",
+    "name": "RestrictImplicitTextCollection",
+    "type": "DWord",
+    "value": "1",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\InputPersonalization\\TrainedDataStore",
+    "name": "HarvestContacts",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Personalization\\Settings",
+    "name": "AcceptedPrivacyPolicy",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection",
+    "name": "AllowTelemetry",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "Start_TrackProgs",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+    "name": "PublishUserActivities",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Siuf\\Rules",
+    "name": "NumberOfSIUFInPeriod",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Siuf\\Rules",
+    "name": "PeriodInNanoSeconds",
+    "type": "QWord",
+    "value": null,
+    "undo": null,
+    "on": false
+   }
+  ],
+  "svc": [
+   {
+    "name": "diagtrack",
+    "start": "Disabled",
+    "undo": "Automatic"
+   },
+   {
+    "name": "WerSvc",
+    "start": "Disabled",
+    "undo": "Manual"
+   }
+  ]
+ },
+ {
+  "id": "WPFTweaksActivity",
+  "group": "recommended",
+  "name": "Stop activity history",
+  "note": "Windows no longer records and uploads which apps and files you open.",
+  "reg": [
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+    "name": "EnableActivityFeed",
+    "type": "DWord",
+    "value": "1",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+    "name": "PublishUserActivities",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+    "name": "UploadUserActivities",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   }
+  ]
+ },
+ {
+  "id": "WPFTweaksConsumerFeatures",
+  "group": "recommended",
+  "name": "Stop surprise app installs",
+  "note": "Keeps Windows from adding promoted apps and games by itself.",
+  "reg": [
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+    "name": "DisableWindowsConsumerFeatures",
+    "type": "DWord",
+    "value": "1",
+    "undo": null,
+    "on": false
+   }
+  ]
+ },
+ {
+  "id": "DefogWidgets",
+  "group": "recommended",
+  "name": "Turn off widgets",
+  "note": "Closes the news and weather panel and the background processes behind it.",
+  "reg": [
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Dsh",
+    "name": "AllowNewsAndInterests",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   }
+  ],
+  "after": "explorer"
+ },
+ {
+  "id": "DefogEdgeBackground",
+  "group": "recommended",
+  "name": "Stop Edge running in the background",
+  "note": "Edge no longer preloads at sign-in or stays open after you close it.",
+  "reg": [
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "StartupBoostEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "BackgroundModeEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   }
+  ]
+ },
+ {
+  "id": "DefogGameRecording",
+  "group": "recommended",
+  "name": "Turn off background game recording",
+  "note": "Frees graphics power in games. Xbox Game Bar can no longer save clips.",
+  "reg": [
+   {
+    "path": "HKCU:\\System\\GameConfigStore",
+    "name": "GameDVR_Enabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR",
+    "name": "AppCaptureEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   }
+  ]
+ },
+ {
+  "id": "DefogStartupDelay",
+  "group": "recommended",
+  "name": "Start apps without waiting",
+  "note": "Removes the pause Windows adds before startup apps open.",
+  "reg": [
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Serialize",
+    "name": "StartupDelayInMSec",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   }
+  ],
+  "after": "signout"
+ },
+ {
+  "id": "DefogWebSearch",
+  "group": "recommended",
+  "name": "Keep web results out of Start",
+  "note": "Start searches only your PC, so results appear sooner.",
+  "reg": [
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+    "name": "BingSearchEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   }
+  ],
+  "after": "explorer"
+ },
+ {
+  "id": "DefogServices",
+  "group": "recommended",
+  "name": "Start fewer services",
+  "note": "Offline maps and storage helpers start only when something needs them.",
+  "svc": [
+   {
+    "name": "MapsBroker",
+    "start": "Manual",
+    "undo": "Automatic"
+   },
+   {
+    "name": "StorSvc",
+    "start": "Manual",
+    "undo": "Automatic"
+   },
+   {
+    "name": "CscService",
+    "start": "Disabled",
+    "undo": "Manual"
+   }
+  ]
+ },
+ {
+  "id": "WPFTweaksDeliveryOptimization",
+  "group": "recommended",
+  "name": "Stop sharing updates with other PCs",
+  "note": "Windows no longer uses your internet to upload updates to strangers.",
+  "reg": [
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization",
+    "name": "DODownloadMode",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   }
+  ]
+ },
+ {
+  "id": "WPFTweaksPreventDeviceMetadataFromNetwork",
+  "group": "recommended",
+  "name": "Block device companion apps",
+  "note": "Plugging in a monitor or mouse no longer installs its app.",
+  "reg": [
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\Device Metadata",
+    "name": "PreventDeviceMetadataFromNetwork",
+    "type": "DWord",
+    "value": "1",
+    "undo": null,
+    "on": false
+   }
+  ]
+ },
+ {
+  "id": "WPFTweaksWPBT",
+  "group": "recommended",
+  "name": "Block software from the PC maker",
+  "note": "Stops programs built into the motherboard from installing themselves at startup.",
+  "reg": [
+   {
+    "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Session Manager",
+    "name": "DisableWpbtExecution",
+    "type": "DWord",
+    "value": "1",
+    "undo": null,
+    "on": false
+   }
+  ],
+  "after": "restart"
+ },
+ {
+  "id": "WPFTweaksEndTaskOnTaskbar",
+  "group": "recommended",
+  "name": "Add End task to the taskbar",
+  "note": "Right-click a frozen app on the taskbar to close it.",
+  "reg": [
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced\\TaskbarDeveloperSettings",
+    "name": "TaskbarEndTask",
+    "type": "DWord",
+    "value": "1",
+    "undo": null,
+    "on": false
+   }
+  ]
+ },
+ {
+  "id": "WPFTweaksHiber",
+  "group": "more",
+  "name": "Turn off hibernation",
+  "note": "Frees several GB on the Windows drive. Also turns off Fast Startup, so leave it on for laptops.",
+  "reg": [
+   {
+    "path": "HKLM:\\System\\CurrentControlSet\\Control\\Session Manager\\Power",
+    "name": "HibernateEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FlyoutMenuSettings",
+    "name": "ShowHibernateOption",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   }
+  ],
+  "apply": "powercfg.exe /hibernate off",
+  "undo": "powercfg.exe /hibernate on"
+ },
+ {
+  "id": "WPFTweaksLocation",
+  "group": "more",
+  "name": "Turn off location",
+  "note": "Maps, weather and the automatic time zone lose your position.",
+  "reg": [
+   {
+    "path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\CapabilityAccessManager\\ConsentStore\\location",
+    "name": "Value",
+    "type": "String",
+    "value": "Deny",
+    "undo": "Allow",
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Sensor\\Overrides\\{BFA794E4-F964-4FDB-90F6-51056BFE4B44}",
+    "name": "SensorPermissionState",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SYSTEM\\Maps",
+    "name": "AutoUpdateEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   }
+  ],
+  "svc": [
+   {
+    "name": "lfsvc",
+    "start": "Disabled",
+    "undo": "Manual"
+   }
+  ]
+ },
+ {
+  "id": "WPFTweaksDisplay",
+  "group": "more",
+  "name": "Turn off animations",
+  "note": "Windows and menus appear at once. Helps most on older PCs.",
+  "reg": [
+   {
+    "path": "HKCU:\\Control Panel\\Desktop",
+    "name": "DragFullWindows",
+    "type": "String",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Control Panel\\Desktop",
+    "name": "MenuShowDelay",
+    "type": "String",
+    "value": "200",
+    "undo": "400",
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Control Panel\\Desktop\\WindowMetrics",
+    "name": "MinAnimate",
+    "type": "String",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "ListviewAlphaSelect",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "ListviewShadow",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "TaskbarAnimations",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\VisualEffects",
+    "name": "VisualFXSetting",
+    "type": "DWord",
+    "value": "3",
+    "undo": "1",
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\DWM",
+    "name": "EnableAeroPeek",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Control Panel\\Desktop",
+    "name": "UserPreferencesMask",
+    "type": "Binary",
+    "value": "9012038010000000",
+    "undo": "9E1E078012000000",
+    "on": false
+   }
+  ],
+  "after": "signout"
+ },
+ {
+  "id": "WPFTweaksDisableBGapps",
+  "group": "more",
+  "name": "Stop Store apps in the background",
+  "note": "Saves memory. Some apps stop sending notifications while closed.",
+  "reg": [
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\BackgroundAccessApplications",
+    "name": "GlobalUserDisabled",
+    "type": "DWord",
+    "value": "1",
+    "undo": "0",
+    "on": false
+   }
+  ],
+  "after": "signout"
+ },
+ {
+  "id": "WPFTweaksDisableExplorerAutoDiscovery",
+  "group": "more",
+  "name": "Open folders faster",
+  "note": "File Explorer stops guessing a layout for each folder. Grouping by date in Downloads goes away.",
+  "reg": [
+   {
+    "path": "HKCU:\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\Bags\\AllFolders\\Shell",
+    "name": "FolderType",
+    "type": "String",
+    "value": "NotSpecified",
+    "undo": null,
+    "on": false
+   }
+  ],
+  "after": "explorer"
+ },
+ {
+  "id": "WPFTweaksRightClickMenu",
+  "group": "more",
+  "name": "Use the classic right-click menu",
+  "note": "Shows every option at once, as in Windows 10.",
+  "reg": [
+   {
+    "path": "HKCU:\\Software\\Classes\\CLSID\\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\\InprocServer32",
+    "name": "",
+    "type": "String",
+    "value": "",
+    "undo": null,
+    "on": false
+   }
+  ],
+  "after": "explorer"
+ },
+ {
+  "id": "WPFTweaksRemoveHomeAndGallery",
+  "group": "more",
+  "name": "Hide Home and Gallery in File Explorer",
+  "note": "File Explorer opens on This PC.",
+  "reg": [
+   {
+    "path": "HKCU:\\Software\\Classes\\CLSID\\{f874310e-b6b7-47dc-bc84-b9e6b38f5903}",
+    "name": "System.IsPinnedToNameSpaceTree",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Classes\\CLSID\\{e88865ea-0e1c-4e20-9aa6-edcd0212c87c}",
+    "name": "System.IsPinnedToNameSpaceTree",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "LaunchTo",
+    "type": "DWord",
+    "value": "1",
+    "undo": null,
+    "on": false
+   }
+  ],
+  "after": "explorer"
+ },
+ {
+  "id": "WPFTweaksStorage",
+  "group": "more",
+  "name": "Turn off Storage Sense",
+  "note": "Windows no longer deletes temporary files by itself.",
+  "reg": [
+   {
+    "path": "HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\StorageSense\\Parameters\\StoragePolicy",
+    "name": "01",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   }
+  ]
+ },
+ {
+  "id": "WPFTweaksBraveDebloat",
+  "group": "more",
+  "name": "Clean up Brave",
+  "note": "Hides Rewards, Wallet, VPN, Leo AI, News and Talk, and stops usage reports.",
+  "reg": [
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\BraveSoftware\\Brave",
+    "name": "BraveRewardsDisabled",
+    "type": "DWord",
+    "value": "1",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\BraveSoftware\\Brave",
+    "name": "BraveWalletDisabled",
+    "type": "DWord",
+    "value": "1",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\BraveSoftware\\Brave",
+    "name": "BraveVPNDisabled",
+    "type": "DWord",
+    "value": "1",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\BraveSoftware\\Brave",
+    "name": "BraveAIChatEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\BraveSoftware\\Brave",
+    "name": "BraveStatsPingEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\BraveSoftware\\Brave",
+    "name": "BraveNewsDisabled",
+    "type": "DWord",
+    "value": "1",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\BraveSoftware\\Brave",
+    "name": "BraveTalkDisabled",
+    "type": "DWord",
+    "value": "1",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\BraveSoftware\\Brave",
+    "name": "BraveP3AEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\BraveSoftware\\Brave",
+    "name": "UrlKeyedAnonymizedDataCollectionEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\BraveSoftware\\Brave",
+    "name": "SafeBrowsingExtendedReportingEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\BraveSoftware\\Brave",
+    "name": "MetricsReportingEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   }
+  ]
+ },
+ {
+  "id": "WPFTweaksEdgeDebloat",
+  "group": "more",
+  "name": "Clean up Edge",
+  "note": "Hides shopping, rewards, collections and suggestions, and stops usage reports.",
+  "reg": [
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\EdgeUpdate",
+    "name": "CreateDesktopShortcutDefault",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "PersonalizationReportingEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge\\ExtensionInstallBlocklist",
+    "name": "1",
+    "type": "String",
+    "value": "ofefcgjbeghpigppfmkologfjadafddi",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "ShowRecommendationsEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "HideFirstRunExperience",
+    "type": "DWord",
+    "value": "1",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "UserFeedbackAllowed",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "ConfigureDoNotTrack",
+    "type": "DWord",
+    "value": "1",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "AlternateErrorPagesEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "EdgeCollectionsEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "EdgeShoppingAssistantEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "MicrosoftEdgeInsiderPromotionEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "ShowMicrosoftRewards",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "WebWidgetAllowed",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "DiagnosticData",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "EdgeAssetDeliveryServiceEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "WalletDonationEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Edge",
+    "name": "DefaultBrowserSettingsCampaignEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   }
+  ]
+ },
+ {
+  "id": "WPFToggleDarkMode",
+  "group": "preference",
+  "name": "Dark mode",
+  "note": "For Windows and apps.",
+  "reg": [
+   {
+    "path": "HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize",
+    "name": "AppsUseLightTheme",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   },
+   {
+    "path": "HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize",
+    "name": "SystemUsesLightTheme",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   }
+  ],
+  "after": "theme"
+ },
+ {
+  "id": "WPFToggleShowExt",
+  "group": "preference",
+  "name": "Show file extensions",
+  "note": "Shows .exe, .png and so on. Makes fake files easier to spot.",
+  "reg": [
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "HideFileExt",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   }
+  ],
+  "after": "explorer"
+ },
+ {
+  "id": "WPFToggleHiddenFiles",
+  "group": "preference",
+  "name": "Show hidden files",
+  "note": "In File Explorer.",
+  "reg": [
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "Hidden",
+    "type": "DWord",
+    "value": "1",
+    "undo": "0",
+    "on": false
+   }
+  ],
+  "after": "explorer"
+ },
+ {
+  "id": "WPFToggleTaskbarAlignment",
+  "group": "preference",
+  "name": "Center the taskbar icons",
+  "note": "Off moves them to the left.",
+  "reg": [
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "TaskbarAl",
+    "type": "DWord",
+    "value": "1",
+    "undo": "0",
+    "on": true
+   }
+  ],
+  "after": "explorer"
+ },
+ {
+  "id": "WPFToggleTaskbarSearch",
+  "group": "preference",
+  "name": "Search icon on the taskbar",
+  "note": null,
+  "reg": [
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+    "name": "SearchboxTaskbarMode",
+    "type": "DWord",
+    "value": "1",
+    "undo": "0",
+    "on": true
+   }
+  ],
+  "after": "explorer"
+ },
+ {
+  "id": "WPFToggleTaskView",
+  "group": "preference",
+  "name": "Task View icon on the taskbar",
+  "note": null,
+  "reg": [
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "ShowTaskViewButton",
+    "type": "DWord",
+    "value": "1",
+    "undo": "0",
+    "on": true
+   }
+  ],
+  "after": "explorer"
+ },
+ {
+  "id": "WPFToggleBatteryPercentage",
+  "group": "preference",
+  "name": "Battery percentage",
+  "note": "Next to the battery icon.",
+  "reg": [
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+    "name": "IsBatteryPercentageEnabled",
+    "type": "DWord",
+    "value": "1",
+    "undo": null,
+    "on": false
+   }
+  ],
+  "after": "explorer"
+ },
+ {
+  "id": "WPFToggleStartMenuRecommendations",
+  "group": "preference",
+  "name": "Recommended section in Start",
+  "note": "Turning it off also turns off Spotlight on the lock screen.",
+  "reg": [
+   {
+    "path": "HKLM:\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Start",
+    "name": "HideRecommendedSection",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": true
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Education",
+    "name": "IsEducationEnvironment",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": true
+   },
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\Explorer",
+    "name": "HideRecommendedSection",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": true
+   }
+  ],
+  "after": "explorer"
+ },
+ {
+  "id": "WPFToggleGameMode",
+  "group": "preference",
+  "name": "Game Mode",
+  "note": "Windows gives games priority.",
+  "reg": [
+   {
+    "path": "HKCU:\\Software\\Microsoft\\GameBar",
+    "name": "AllowAutoGameMode",
+    "type": "DWord",
+    "value": "1",
+    "undo": "0",
+    "on": true
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\GameBar",
+    "name": "AutoGameModeEnabled",
+    "type": "DWord",
+    "value": "1",
+    "undo": "0",
+    "on": true
+   }
+  ]
+ },
+ {
+  "id": "WPFToggleMouseAcceleration",
+  "group": "preference",
+  "name": "Mouse acceleration",
+  "note": "The pointer goes further when you move faster. Many players turn this off.",
+  "reg": [
+   {
+    "path": "HKCU:\\Control Panel\\Mouse",
+    "name": "MouseSpeed",
+    "type": "String",
+    "value": "1",
+    "undo": "0",
+    "on": true
+   },
+   {
+    "path": "HKCU:\\Control Panel\\Mouse",
+    "name": "MouseThreshold1",
+    "type": "String",
+    "value": "6",
+    "undo": "0",
+    "on": true
+   },
+   {
+    "path": "HKCU:\\Control Panel\\Mouse",
+    "name": "MouseThreshold2",
+    "type": "String",
+    "value": "10",
+    "undo": "0",
+    "on": true
+   }
+  ],
+  "after": "mouse"
+ },
+ {
+  "id": "WPFToggleWindowSnapping",
+  "group": "preference",
+  "name": "Snap windows",
+  "note": "Drag a window to an edge to resize it.",
+  "reg": [
+   {
+    "path": "HKCU:\\Control Panel\\Desktop",
+    "name": "WindowArrangementActive",
+    "type": "String",
+    "value": "1",
+    "undo": "0",
+    "on": true
+   }
+  ],
+  "after": "signout"
+ },
+ {
+  "id": "WPFToggleStickyKeys",
+  "group": "preference",
+  "name": "Sticky Keys shortcut",
+  "note": "Pressing Shift five times opens the Sticky Keys question.",
+  "reg": [
+   {
+    "path": "HKCU:\\Control Panel\\Accessibility\\StickyKeys",
+    "name": "Flags",
+    "type": "String",
+    "value": "510",
+    "undo": "506",
+    "on": true
+   }
+  ],
+  "after": "signout"
+ },
+ {
+  "id": "WPFToggleNumLock",
+  "group": "preference",
+  "name": "Num Lock at startup",
+  "note": null,
+  "reg": [
+   {
+    "path": "HKU:\\.Default\\Control Panel\\Keyboard",
+    "name": "InitialKeyboardIndicators",
+    "type": "String",
+    "value": "2",
+    "undo": "0",
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Control Panel\\Keyboard",
+    "name": "InitialKeyboardIndicators",
+    "type": "String",
+    "value": "2",
+    "undo": "0",
+    "on": false
+   }
+  ]
+ },
+ {
+  "id": "WPFToggleScrollbars",
+  "group": "preference",
+  "name": "Always show scrollbars",
+  "note": null,
+  "reg": [
+   {
+    "path": "HKCU:\\Control Panel\\Accessibility",
+    "name": "DynamicScrollbars",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   }
+  ]
+ },
+ {
+  "id": "WPFToggleDisableLockscreen",
+  "group": "preference",
+  "name": "Skip the lock screen",
+  "note": "Goes straight to sign-in.",
+  "reg": [
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\Personalization",
+    "name": "NoLockScreen",
+    "type": "DWord",
+    "value": "1",
+    "undo": null,
+    "on": false
+   }
+  ]
+ },
+ {
+  "id": "WPFToggleLoginBlur",
+  "group": "preference",
+  "name": "Blur the sign-in background",
+  "note": null,
+  "reg": [
+   {
+    "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+    "name": "DisableAcrylicBackgroundOnLogon",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": true
+   }
+  ]
+ },
+ {
+  "id": "WPFToggleHideSettingsHome",
+  "group": "preference",
+  "name": "Home page in Settings",
+  "note": null,
+  "reg": [
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+    "name": "SettingsPageVisibility",
+    "type": "String",
+    "value": "show:home",
+    "undo": "hide:home",
+    "on": true
+   }
+  ]
+ },
+ {
+  "id": "WPFToggleNewOutlook",
+  "group": "preference",
+  "name": "New Outlook",
+  "note": "Off keeps the classic Outlook.",
+  "reg": [
+   {
+    "path": "HKCU:\\SOFTWARE\\Microsoft\\Office\\16.0\\Outlook\\Preferences",
+    "name": "UseNewOutlook",
+    "type": "DWord",
+    "value": "1",
+    "undo": "0",
+    "on": true
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Office\\16.0\\Outlook\\Options\\General",
+    "name": "HideNewOutlookToggle",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": true
+   },
+   {
+    "path": "HKCU:\\Software\\Policies\\Microsoft\\Office\\16.0\\Outlook\\Options\\General",
+    "name": "DoNewOutlookAutoMigration",
+    "type": "DWord",
+    "value": "0",
+    "undo": "0",
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Policies\\Microsoft\\Office\\16.0\\Outlook\\Preferences",
+    "name": "NewOutlookMigrationUserSetting",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": true
+   }
+  ]
+ },
+ {
+  "id": "WPFToggleVerboseLogon",
+  "group": "preference",
+  "name": "Detailed startup messages",
+  "note": "Shows what Windows is doing while it starts and shuts down.",
+  "reg": [
+   {
+    "path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+    "name": "VerboseStatus",
+    "type": "DWord",
+    "value": "1",
+    "undo": "0",
+    "on": false
+   }
+  ]
+ },
+ {
+  "id": "WPFToggleDetailedBSoD",
+  "group": "preference",
+  "name": "Detailed crash screen",
+  "note": "Shows the technical details when Windows crashes.",
+  "reg": [
+   {
+    "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\CrashControl",
+    "name": "DisplayParameters",
+    "type": "DWord",
+    "value": "1",
+    "undo": "0",
+    "on": false
+   },
+   {
+    "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\CrashControl",
+    "name": "DisableEmoticon",
+    "type": "DWord",
+    "value": "1",
+    "undo": "0",
+    "on": false
+   }
+  ]
+ },
+ {
+  "id": "WPFToggleLongPaths",
+  "group": "preference",
+  "name": "Allow long file paths",
+  "note": "More than 260 characters.",
+  "reg": [
+   {
+    "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\FileSystem",
+    "name": "LongPathsEnabled",
+    "type": "DWord",
+    "value": "1",
+    "undo": "0",
+    "on": false
+   }
+  ]
+ },
+ {
+  "id": "WPFToggleStandbyFix",
+  "group": "preference",
+  "name": "Stay online during sleep",
+  "note": "For laptops with modern standby.",
+  "reg": [
+   {
+    "path": "HKCU:\\SOFTWARE\\Policies\\Microsoft\\Power\\PowerSettings\\f15576e8-98b7-4186-b944-eafa664402d9",
+    "name": "ACSettingIndex",
+    "type": "DWord",
+    "value": "1",
+    "undo": "0",
+    "on": true
+   }
+  ]
+ },
+ {
+  "id": "WPFToggleS3Sleep",
+  "group": "preference",
+  "name": "Use classic S3 sleep",
+  "note": "Only if your PC supports it.",
+  "reg": [
+   {
+    "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Power",
+    "name": "PlatformAoAcOverride",
+    "type": "DWord",
+    "value": "0",
+    "undo": null,
+    "on": false
+   }
+  ],
+  "after": "restart"
+ },
+ {
+  "id": "WPFTweaksSvcHostSplitting",
+  "group": "advanced",
+  "name": "Group Windows services together",
+  "note": "Fewer processes and a little less memory, for PCs with 12 GB or less. Can upset Xbox services.",
+  "reg": [
+   {
+    "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control",
+    "name": "SvcHostSplitThresholdInKB",
+    "type": "DWord",
+    "value": "@memoryKB",
+    "undo": "3670016",
+    "on": false
+   }
+  ],
+  "after": "restart"
+ },
+ {
+  "id": "WPFTweaksDisableSearchIndexing",
+  "group": "advanced",
+  "name": "Turn off search indexing",
+  "note": "Less disk work on old hard drives, but searching for files gets much slower.",
+  "svc": [
+   {
+    "name": "WSearch",
+    "start": "Disabled",
+    "undo": "Automatic"
+   }
+  ]
+ },
+ {
+  "id": "WPFTweaksDisableNotifications",
+  "group": "advanced",
+  "name": "Turn off all notifications",
+  "note": "Also removes the calendar from the taskbar.",
+  "reg": [
+   {
+    "path": "HKCU:\\Software\\Policies\\Microsoft\\Windows\\Explorer",
+    "name": "DisableNotificationCenter",
+    "type": "DWord",
+    "value": "1",
+    "undo": null,
+    "on": false
+   },
+   {
+    "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\PushNotifications",
+    "name": "ToastEnabled",
+    "type": "DWord",
+    "value": "0",
+    "undo": "1",
+    "on": false
+   }
+  ],
+  "after": "explorer"
+ },
+ {
+  "id": "WPFTweaksIPv46",
+  "group": "advanced",
+  "name": "Prefer IPv4",
+  "note": "Can help on networks where IPv6 is set up badly.",
+  "reg": [
+   {
+    "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Services\\Tcpip6\\Parameters",
+    "name": "DisabledComponents",
+    "type": "DWord",
+    "value": "32",
+    "undo": "0",
+    "on": false
+   }
+  ],
+  "after": "restart"
+ },
+ {
+  "id": "WPFTweaksTeredo",
+  "group": "advanced",
+  "name": "Turn off Teredo",
+  "note": "An old IPv6 tunnel. A few games need it.",
+  "reg": [
+   {
+    "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Services\\Tcpip6\\Parameters",
+    "name": "DisabledComponents",
+    "type": "DWord",
+    "value": "1",
+    "undo": "0",
+    "on": false
+   }
+  ],
+  "after": "restart"
+ },
+ {
+  "id": "WPFTweaksDisableIPv6",
+  "group": "advanced",
+  "name": "Turn off IPv6",
+  "note": "Only if you know your network does not need it.",
+  "reg": [
+   {
+    "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Services\\Tcpip6\\Parameters",
+    "name": "DisabledComponents",
+    "type": "DWord",
+    "value": "255",
+    "undo": "0",
+    "on": false
+   }
+  ],
+  "after": "restart"
+ },
+ {
+  "id": "WPFTweaksUTC",
+  "group": "advanced",
+  "name": "Keep the hardware clock in UTC",
+  "note": "Fixes a wrong clock when you also start Linux on this PC.",
+  "reg": [
+   {
+    "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\TimeZoneInformation",
+    "name": "RealTimeIsUniversal",
+    "type": "QWord",
+    "value": "1",
+    "undo": "0",
+    "on": false
+   }
+  ],
+  "after": "restart"
+ },
+ {
+  "id": "DefogDriverApps",
+  "group": "advanced",
+  "name": "Block apps bundled with drivers",
+  "note": "Stops Razer Synapse and similar apps from installing with a driver.",
+  "reg": [
+   {
+    "path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Device Installer",
+    "name": "DisableCoInstallers",
+    "type": "DWord",
+    "value": "1",
+    "undo": "0",
+    "on": false
+   }
+  ]
+ },
+ {
+  "id": "WPFTweaksReservedStorage",
+  "group": "advanced",
+  "name": "Turn off reserved storage",
+  "note": "Frees 7 to 10 GB. Turn it back on before a big Windows upgrade.",
+  "apply": "dism /English /Online /Set-ReservedStorageState /State:Disabled",
+  "undo": "dism /English /Online /Set-ReservedStorageState /State:Enabled"
+ },
+ {
+  "id": "WPFTweaksWindowsAI",
+  "group": "advanced",
+  "name": "Remove Windows AI",
+  "note": "Copilot, Recall and the AI parts of Notepad.",
+  "action": "Remove",
+  "apply": "#remove-ai",
+  "warn": "This removes Copilot and turns off Recall. To get Copilot back, install it from the Microsoft Store."
+ },
+ {
+  "id": "WPFTweaksRemoveOneDrive",
+  "group": "advanced",
+  "name": "Remove OneDrive",
+  "note": "Your files stay in the OneDrive folder.",
+  "action": "Remove",
+  "apply": "#remove-onedrive",
+  "warn": "OneDrive is uninstalled and stops syncing. Files marked \"online only\" are not on this PC, so download those first. Your Documents and Desktop may live inside the OneDrive folder."
+ },
+ {
+  "id": "WPFTweaksRemoveEdge",
+  "group": "advanced",
+  "name": "Remove Microsoft Edge",
+  "note": "Some Windows features open links only in Edge.",
+  "action": "Remove",
+  "apply": "#remove-edge",
+  "warn": "Install another browser first. This also deletes Edge bookmarks and saved passwords on this PC."
+ },
+ {
+  "id": "WPFTweaksDisableBitLocker",
+  "group": "advanced",
+  "name": "Turn off BitLocker",
+  "note": "Decrypts the Windows drive. This can take hours.",
+  "action": "Turn off",
+  "apply": "#bitlocker-off",
+  "warn": "Without encryption, anyone who takes this PC or its drive can read your files."
+ },
+ {
+  "id": "WPFOOSUbutton",
+  "group": "advanced",
+  "name": "O&O ShutUp10++",
+  "note": "Another maker's app with many more privacy switches. Opens its page in your browser.",
+  "action": "Open",
+  "apply": "#shutup10"
+ }
+]

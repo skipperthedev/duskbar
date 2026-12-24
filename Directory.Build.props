@@ -1,0 +1,18 @@
+<Project>
+  <PropertyGroup>
+    <!-- .NET Framework 4.8 is part of Windows 10 (2019 and later) and Windows 11, so the exe needs nothing installed. -->
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Version>1.0.0</Version>
+    <Authors>Tristan Liebenberg</Authors>
+    <Company>Tristan Liebenberg</Company>
+    <Copyright>Copyright (c) 2026 Tristan Liebenberg. Free, not for sale.</Copyright>
+    <!-- No folder names of the PC it was built on end up in the programs. -->
+    <PathMap>$(MSBuildThisFileDirectory)=/duskbar/</PathMap>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <!-- Build output stays out of OneDrive, which would sync and lock it. -->
+    <ArtifactsPath>$([System.IO.Path]::GetTempPath())Duskbar-build</ArtifactsPath>
+  </PropertyGroup>
+</Project>

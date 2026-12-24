@@ -1,0 +1,10 @@
+/app/
+bin/
+obj/
+.vs/
+*.user
+*.log
+*.key
+*signing-backup*
+__pycache__/
+/ed_tmp.py

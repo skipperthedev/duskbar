@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>DuskbarCleaner</AssemblyName>
+    <RootNamespace>Duskbar</RootNamespace>
+    <UseWPF>true</UseWPF>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>cleaner.ico</ApplicationIcon>
+    <StartupObject>Duskbar.Program</StartupObject>
+    <Product>Duskbar Cleaner</Product>
+    <AssemblyTitle>Duskbar Cleaner</AssemblyTitle>
+    <Description>Clears the clutter out of Windows</Description>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+    <GenerateSupportedRuntime>false</GenerateSupportedRuntime>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.ServiceProcess" />
+    <Resource Include="cleaner.ico" />
+    <InternalsVisibleTo Include="Cleaner.Tests" />
+    <EmbeddedResource Include="Data\*" LogicalName="%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Scripts\*" LogicalName="%(Filename)%(Extension)" />
+    <Using Include="System" /><Using Include="System.Collections.Generic" /><Using Include="System.IO" />
+    <Using Include="System.Linq" /><Using Include="System.Threading" /><Using Include="System.Threading.Tasks" />
+  </ItemGroup>
+</Project>

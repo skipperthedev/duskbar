@@ -1,0 +1,17 @@
+name: Something doesn't work
+description: Tell me what went wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes: { value: "Issues are public. Please leave out names, keys and private pictures." }
+  - type: input
+    attributes: { label: Version, description: "Settings > General in Duskbar, or More in the Cleaner", placeholder: "1.0.0" }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Windows, description: "Press Win+R and type winver", placeholder: "Windows 11 25H2" }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: What did you do, and what happened? }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: What did you expect? }

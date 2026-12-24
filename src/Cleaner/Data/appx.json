@@ -1,0 +1,240 @@
+[
+ {
+  "id": "Microsoft.BingSearch",
+  "name": "Bing Search",
+  "note": "Integrates Microsoft Bing search capabilities and web services directly into the operating system.",
+  "store": "9NZBF4GT040C",
+  "junk": true
+ },
+ {
+  "id": "Microsoft.WindowsCalculator",
+  "name": "Calculator",
+  "note": "Performs standard arithmetic, scientific operations, programming calculations, and unit conversions.",
+  "store": "9WZDNCRFHVN5",
+  "junk": false
+ },
+ {
+  "id": "Microsoft.WindowsCamera",
+  "name": "Camera",
+  "note": "Captures photographs and records video files via connected webcams or imaging hardware.",
+  "store": "9WZDNCRFJBBG",
+  "junk": false
+ },
+ {
+  "id": "Clipchamp.Clipchamp",
+  "name": "Clipchamp",
+  "note": "Provides a user-friendly video editor with built-in templates, effects, and timeline editing tools.",
+  "store": "9P1J8S7CCWWT",
+  "junk": true
+ },
+ {
+  "id": "Microsoft.WindowsAlarms",
+  "name": "Clock",
+  "note": "Features world clocks, alarms, countdown timers, stopwatches, and dedicated focus session tracking.",
+  "store": "9WZDNCRFJ3PR",
+  "junk": false
+ },
+ {
+  "id": "Microsoft.Copilot",
+  "name": "Copilot",
+  "note": "Launches the Microsoft AI companion for contextual answers, creative writing assistance, and intelligent web search.",
+  "store": "9NHT9RB2F4HD",
+  "junk": true
+ },
+ {
+  "id": "Microsoft.Windows.DevHome",
+  "name": "Dev Home",
+  "note": "Provides a specialized dashboard for software developer environment setups, repository syncing, and hardware widgets.",
+  "store": "9N8MHTPHNGVV",
+  "junk": true
+ },
+ {
+  "id": "Microsoft.WindowsFeedbackHub",
+  "name": "Feedback Hub",
+  "note": "Allows users to submit bug reports, feature suggestions, and diagnostic data directly to Microsoft.",
+  "store": "9NBLGGH4R32N",
+  "junk": true
+ },
+ {
+  "id": "Microsoft.GetHelp",
+  "name": "Get Help",
+  "note": "Provides access to automated troubleshooting guides, support documentation, and direct Microsoft customer assistance.",
+  "store": "9PKDZBMV1H3T",
+  "junk": true
+ },
+ {
+  "id": "Microsoft.ZuneMusic",
+  "name": "Media Player",
+  "note": "Plays local audio and video files with modern playlist management and casting capabilities.",
+  "store": "9WZDNCRFJ3PT",
+  "junk": false
+ },
+ {
+  "id": "Microsoft.MicrosoftOfficeHub",
+  "name": "Microsoft 365",
+  "note": "Serves as a centralized launcher and dashboard for accessing cloud-based Microsoft 365 apps and recent documents.",
+  "store": "9WZDNCRD29V9",
+  "junk": true
+ },
+ {
+  "id": "MSTeams",
+  "name": "Microsoft Teams",
+  "note": "Facilitates instant messaging, video conferencing, file sharing, and workspace collaboration.",
+  "store": "XP8BT8DW290MPQ",
+  "junk": false
+ },
+ {
+  "id": "MicrosoftWindows.CrossDevice",
+  "name": "Mobile Devices",
+  "note": "Manages system-level background connectivity with paired mobile devices. Removing this may disable cross-device features such as phone screen mirroring, file transfer, and mobile hotspot handoff integrated into Windows Settings.",
+  "store": "9NTXGKQ8P7N0",
+  "junk": false
+ },
+ {
+  "id": "Microsoft.ZuneVideo",
+  "name": "Movies & TV",
+  "note": "The default video player and storefront for purchasing or renting media.",
+  "store": "9WZDNCRFJ3P2",
+  "junk": true
+ },
+ {
+  "id": "Microsoft.BingNews",
+  "name": "News",
+  "note": "Aggregates breaking news headlines, personalized article feeds, and world current events.",
+  "store": "9WZDNCRFHVFW",
+  "junk": true
+ },
+ {
+  "id": "Microsoft.WindowsNotepad",
+  "name": "Notepad",
+  "note": "Provides a lightweight text editor with multi-tab support for plain text files and code snippets.",
+  "store": "9MSMLRH6LZF3",
+  "junk": false
+ },
+ {
+  "id": "Microsoft.OutlookForWindows",
+  "name": "Outlook for Windows",
+  "note": "Provides modern email management, calendar scheduling, and contact organization features.",
+  "store": "9NRX63209R7B",
+  "junk": false
+ },
+ {
+  "id": "Microsoft.Paint",
+  "name": "Paint",
+  "note": "Provides built-in digital sketching, basic image editing, and pixel-level graphic manipulation tools.",
+  "store": "9PCFS5B6T72H",
+  "junk": false
+ },
+ {
+  "id": "Microsoft.YourPhone",
+  "name": "Phone Link",
+  "note": "Synchronizes text messages, phone notifications, photos, and calls from a mobile device to the desktop.",
+  "store": "9NMPJ99VJBWV",
+  "junk": false
+ },
+ {
+  "id": "Microsoft.Windows.Photos",
+  "name": "Photos",
+  "note": "Organizes, views, and crops local images with basic color adjustment and album creation tools.",
+  "store": "9WZDNCRFJBH4",
+  "junk": false
+ },
+ {
+  "id": "Microsoft.PowerAutomateDesktop",
+  "name": "Power Automate",
+  "note": "Automates repetitive workflows and desktop tasks using low-code visual scripting.",
+  "store": "9NFTCH6J7FHV",
+  "junk": true
+ },
+ {
+  "id": "MicrosoftCorporationII.QuickAssist",
+  "name": "Quick Assist",
+  "note": "Enables secure remote technical support and screen sharing over an internet connection.",
+  "store": "9P7BP5VNWKX5",
+  "junk": false
+ },
+ {
+  "id": "Microsoft.ScreenSketch",
+  "name": "Snipping Tool",
+  "note": "Captures screenshots or screen recordings with built-in markup, image cropping, and optical character recognition (OCR).",
+  "store": "9MZ95KL8MR0L",
+  "junk": false
+ },
+ {
+  "id": "Microsoft.MicrosoftSolitaireCollection",
+  "name": "Solitaire Collection",
+  "note": "Bundles built-in card game modes including Klondike, Spider, FreeCell, Pyramid, and TriPeaks alongside daily challenges.",
+  "store": null,
+  "junk": true
+ },
+ {
+  "id": "Microsoft.WindowsSoundRecorder",
+  "name": "Sound Recorder",
+  "note": "Records and trims live audio inputs with simple microphone adjustment controls.",
+  "store": "9WZDNCRFHWKN",
+  "junk": false
+ },
+ {
+  "id": "Microsoft.StartExperiencesApp",
+  "name": "Start Experiences App",
+  "note": "Powers the Windows Widgets board, delivering a personalized feed of news, weather, sports, and finance content.",
+  "store": "9PC1H9VN18CM",
+  "junk": true
+ },
+ {
+  "id": "Microsoft.MicrosoftStickyNotes",
+  "name": "Sticky Notes",
+  "note": "Creates quick, floating text notes on the desktop that automatically sync across devices.",
+  "store": "9NBLGGH4QGHW",
+  "junk": false
+ },
+ {
+  "id": "Microsoft.Todos",
+  "name": "To Do",
+  "note": "Creates, tracks, and synchronizes personal tasks, smart lists, and daily reminders.",
+  "store": "9NBLGGH5R558",
+  "junk": false
+ },
+ {
+  "id": "Microsoft.BingWeather",
+  "name": "Weather",
+  "note": "Displays local real-time weather tracking, radar maps, and historical meteorological forecasts.",
+  "store": "9WZDNCRFJ3Q2",
+  "junk": true
+ },
+ {
+  "id": "Microsoft.GamingApp",
+  "name": "Xbox App",
+  "note": "Serves as the primary gaming library manager, social community interface, and PC Game Pass dashboard.",
+  "store": "9MV0B5HZVK9Z",
+  "junk": false
+ },
+ {
+  "id": "Microsoft.XboxGamingOverlay",
+  "name": "Xbox Game Bar",
+  "note": "Provides customizable in-game status widgets, audio balancing sliders, system monitoring tools, and gameplay recording.",
+  "store": "9NZKPSTSNW4P",
+  "junk": false
+ },
+ {
+  "id": "Microsoft.XboxIdentityProvider",
+  "name": "Xbox Identity Provider",
+  "note": "Manages Xbox network user authentication and background account validation for connected titles. Warning: removing this may break Microsoft account sign-in for non-Xbox games and apps that rely on this authentication pipeline.",
+  "store": "9WZDNCRD1HKW",
+  "junk": false
+ },
+ {
+  "id": "Microsoft.XboxSpeechToTextOverlay",
+  "name": "Xbox Speech To Text Overlay",
+  "note": "Provides system-level live accessibility captions and voice-to-text translation for gaming chat networks.",
+  "store": null,
+  "junk": false
+ },
+ {
+  "id": "Microsoft.Xbox.TCUI",
+  "name": "Xbox TCUI",
+  "note": "Provides core account connection UI modules for single sign-on flows within game titles. Warning: removing this may break Microsoft account authentication in games and apps that do not otherwise require the Xbox app.",
+  "store": null,
+  "junk": false
+ }
+]
