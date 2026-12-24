@@ -1,0 +1,24 @@
+# Turns the signed files on the dist branch into a release. It builds nothing and holds no secrets: the signing key never leaves the owner's PC.
+name: Release
+on:
+  push:
+    branches: [dist]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: dist, persist-credentials: false }
+      - name: Check the files
+        run: |
+          grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$' VERSION
+          grep -Eq '^[0-9a-f]{40}$' COMMIT
+          sha256sum -c SHA256SUMS.txt
+      - name: Make the release
+        env: { GH_TOKEN: "${{ github.token }}", REPO: "${{ github.repository }}" }
+        run: |
+          v=$(cat VERSION)
+          gh release create "v$v" --repo "$REPO" --target "$(cat COMMIT)" --title "Duskbar $v" --notes-file NOTES.md --latest \
+            "Duskbar-$v.zip" Duskbar.exe DuskbarCleaner.exe SHA256SUMS.txt update.json update.sig
